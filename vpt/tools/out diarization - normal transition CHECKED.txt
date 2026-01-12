@@ -1,0 +1,10 @@
+Combined Segments:
+Start: 0.00s, End: 42.00s, Speaker: Speaker 1
+Start: 40.75s, End: 70.00s, Speaker: Speaker 2 start=45s
+Start: 68.75s, End: 84.75s, Speaker: Speaker 3 start=70s
+Start: 83.50s, End: 112.25s, Speaker: Speaker 2 start=84.75
+Start: 111.00s, End: 118.25s, Speaker: Speaker 3 start=112
+Start: 117.00s, End: 142.50s, Speaker: Speaker 2 start=117
+Start: 141.25s, End: 148.25s, Speaker: Speaker 3 start=142
+Start: 147.00s, End: 166.25s, Speaker: Speaker 2 start=147
+Start: 165.00s, End: 283.50s, Speaker: Speaker 1 start=165

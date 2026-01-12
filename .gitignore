@@ -1,0 +1,85 @@
+# Project Specific #
+####################
+.vscode
+.vs
+/.refactorings
+/*.make
+/.ptp-sync
+/*.kdev4
+/.kdev4/
+/*.xml
+.pydevproject
+*.pyc
+*.pyo
+/.gitreview
+build
+dist
+easy_install*
+.project
+.settings
+.tox
+.venv
+venv
+.coverage*
+*.egg-info
+*.egg-link
+*.ipynb
+BRANCH
+REVISION
+VERSION
+__pycache__
+.idea
+.env*
+
+# Backup files #
+################
+*~
+*.old
+*.bak
+*.new
+*.orig
+*.save
+
+# Compiled source #
+###################
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages #
+############
+# it's better to unpack these files and commit the raw source
+# git has its own built in compression methods
+*.7z
+*.dmg
+*.gz
+*.gzip
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.bz2
+*.tgz
+*.tbz
+*.tbz2
+*.rpm
+*.deb
+
+# Logs and databases #
+######################
+*.log
+*.sql
+*.sqlite
+*.db
+
+# OS generated files #
+######################
+.DS_Store*
+ehthumbs.db
+Icon?
+Thumbs.db
+.~lock*

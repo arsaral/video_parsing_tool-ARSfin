@@ -1,0 +1,3 @@
+Loaded the voice encoder model on cpu in 0.01 seconds.
+Resemblyzer VoiceEncoder initialized.
+Diarization started.
